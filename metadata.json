@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Chat - Gemini-Powered English Practice",
+  "description": "An interactive chatbot to practice your English speaking and writing skills. LinguaChat provides real-time feedback and text-to-speech functionality, powered by Google's Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
